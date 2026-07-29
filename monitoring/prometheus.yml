@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: 'cloud_web_app'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['web-app-1:3000', 'web-app-2:3000']
+        labels:
+          environment: 'production'
+          cluster: 'aws-us-east-1'
+
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']

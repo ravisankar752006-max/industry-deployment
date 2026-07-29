@@ -1,0 +1,31 @@
+{
+  "name": "industry-cloud-web-app",
+  "version": "1.0.0",
+  "description": "Production-grade, highly scalable cloud web application with automated containerization, HPA autoscaling, CI/CD, and Prometheus/Grafana monitoring.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cloud",
+    "devops",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "prometheus",
+    "grafana",
+    "aws",
+    "azure",
+    "gcp"
+  ],
+  "author": "Cloud Infrastructure Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "prom-client": "^15.1.2"
+  }
+}
